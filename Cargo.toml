@@ -7,7 +7,7 @@ authors = [
 ]
 
 [dependencies]
-rand = "0.8.5"
+rand = "0.8.6"
 elliptic-curve = "0.13.8"
 secp256k1 = { version =  "0.28.0", features = ["rand"]  }
 sha2 = { version = "0.10.8", features = ["std"] }
